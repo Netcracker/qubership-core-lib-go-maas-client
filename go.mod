@@ -1,13 +1,13 @@
 module github.com/netcracker/qubership-core-lib-go-maas-client/v3
 
-go 1.26.5
+go 1.27.0
 
 require (
 	github.com/failsafe-go/failsafe-go v0.9.8
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/gorilla/websocket v1.5.3
-	github.com/netcracker/qubership-core-lib-go-stomp-websocket/v3 v3.7.1
-	github.com/netcracker/qubership-core-lib-go/v3 v3.16.1
+	github.com/netcracker/qubership-core-lib-go-stomp-websocket/v3 v3.7.2
+	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
 	github.com/rabbitmq/amqp091-go v1.17.0
 	github.com/stretchr/testify v1.12.1
 )
